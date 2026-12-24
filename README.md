@@ -34,4 +34,8 @@ To use the AI text improvement feature, you need to configure a Gemini API key:
    GEMINI_API_KEY=your_api_key_here
    ```
 
+4. Set `AI_ACCESS_CODE` to a long random value (`openssl rand -hex 24`). Users must enter this code to call the AI. Without it, the AI feature is disabled.
+
+Set both variables on your host too (e.g. Vercel), then redeploy.
+
 The API key is only used server-side and is never exposed to the client.
